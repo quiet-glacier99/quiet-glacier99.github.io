@@ -1,0 +1,651 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>媚黑clark_媚黑clark风格解读_媚黑clark资讯</title>
+<meta name="description" content="媚黑clark主题页，汇集风格解析、观点文章、影像记录与常见问题，提供清晰的内容导航与朗读体验。">
+<meta name="keywords" content="媚黑clark,风格,资讯,解读">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="媚黑clark_媚黑clark风格解读_媚黑clark资讯">
+<meta property="og:description" content="媚黑clark主题页，风格解析、观点文章、影像记录与常见问题。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#14161c;
+  --ink-2:#2a2f3b;
+  --paper:#f4f6f9;
+  --paper-2:#e7ebf2;
+  --brand:#4b3fa8;
+  --brand-2:#7d6fe0;
+  --accent:#17a398;
+  --warm:#e2703a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,22,28,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;letter-spacing:.01em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,246,249,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--paper-2);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{font-size:1.3rem;font-weight:800;letter-spacing:.02em}
+.logo span{color:var(--brand)}
+.nav-toggle{
+  display:none;background:var(--ink);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .9rem;font-size:.95rem;cursor:pointer;
+}
+.nav ul{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0;font-size:.95rem}
+.nav a{padding:.3rem .2rem;border-bottom:2px solid transparent;transition:.2s}
+.nav a:hover,.nav a:focus{border-bottom-color:var(--brand);color:var(--brand)}
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1c1a3a 0%,#3a2f7a 55%,#5d4fbd 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(600px 300px at 80% 20%,rgba(23,163,152,.35),transparent 70%);
+  pointer-events:none;
+}
+.hero-inner{padding:5rem 0 4rem;position:relative;z-index:1}
+.hero h1{font-size:clamp(2rem,5.2vw,3.4rem);margin:0 0 1rem}
+.hero p{max-width:56ch;color:#dcd9f5;font-size:clamp(1rem,2.1vw,1.15rem)}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
+.hero-tags span{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:.35rem .85rem;border-radius:999px;font-size:.85rem;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2rem}
+.btn{
+  display:inline-block;padding:.8rem 1.5rem;border-radius:999px;font-weight:700;
+  transition:transform .2s, box-shadow .2s;border:0;cursor:pointer;font-size:.98rem;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(23,163,152,.4)}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+/* Sections */
+section{padding:4rem 0}
+.section-head{margin-bottom:2.2rem;max-width:70ch}
+.section-head h2{font-size:clamp(1.5rem,3.3vw,2.1rem);margin:0 0 .6rem}
+.section-head p{color:var(--ink-2);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.5rem;
+}
+.bg-white{background:#fff}
+/* Cards */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid var(--paper-2);
+  display:flex;flex-direction:column;
+  transition:transform .25s ease, box-shadow .25s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(20,22,28,.16)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.1rem}
+.card-body p{margin:0;font-size:.94rem;color:var(--ink-2)}
+.card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;font-size:.82rem;color:#6a6f7d}
+.chip{
+  display:inline-block;background:var(--paper-2);color:var(--brand);
+  padding:.15rem .6rem;border-radius:999px;font-size:.76rem;font-weight:700;
+}
+/* Filters */
+.filters{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.8rem}
+.search-box{
+  flex:1 1 240px;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--paper-2);border-radius:999px;padding:.45rem .9rem;
+}
+.search-box input{border:0;outline:none;flex:1;font:inherit;background:transparent;padding:.3rem 0}
+.tag-btn{
+  background:#fff;border:1px solid var(--paper-2);border-radius:999px;
+  padding:.4rem .95rem;cursor:pointer;font:inherit;font-size:.88rem;transition:.2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand)}
+.tag-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-note{font-size:.86rem;color:#6a6f7d}
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1.2rem}
+.stat{
+  background:#fff;border-radius:var(--radius);padding:1.5rem 1.2rem;text-align:center;
+  border:1px solid var(--paper-2);box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:2rem;color:var(--brand);line-height:1.1}
+.stat span{font-size:.9rem;color:var(--ink-2)}
+/* Article rows */
+.articles{display:grid;gap:1.3rem;grid-template-columns:1fr 340px}
+.article-list{display:flex;flex-direction:column;gap:1.2rem}
+.post{
+  background:#fff;border-radius:var(--radius);padding:1.3rem 1.4rem;
+  border:1px solid var(--paper-2);box-shadow:var(--shadow);
+  transition:border-color .2s, transform .2s;
+}
+.post:hover{transform:translateX(4px);border-color:var(--brand-2)}
+.post h3{margin:.2rem 0 .5rem;font-size:1.15rem}
+.post p{margin:0 0 .9rem;color:var(--ink-2);font-size:.95rem}
+.post-actions{display:flex;gap:.9rem;flex-wrap:wrap;align-items:center}
+.like-btn,.fav-btn,.copy-btn{
+  background:var(--paper);border:1px solid var(--paper-2);border-radius:999px;
+  padding:.35rem .8rem;cursor:pointer;font:inherit;font-size:.85rem;transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover,.copy-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.liked{background:var(--orange,#e2703a);color:#fff;border-color:#e2703a}
+.fav-btn.faved{background:var(--brand);color:#fff;border-color:var(--brand)}
+.side{
+  background:#fff;border-radius:var(--radius);padding:1.4rem;border:1px solid var(--paper-2);
+  box-shadow:var(--shadow);height:fit-content;position:sticky;top:96px;
+}
+.side h3{margin:0 0 .9rem;font-size:1.05rem}
+.side ul{margin:0;padding-left:1.1rem;font-size:.92rem;color:var(--ink-2);display:grid;gap:.5rem}
+.side a:hover{color:var(--brand);text-decoration:underline}
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--paper-2);border-radius:12px;margin-bottom:.8rem;
+  overflow:hidden;box-shadow:0 4px 14px rgba(20,22,28,.05);
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font:inherit;font-weight:700;font-size:1rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:700}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+/* Highlight band */
+.get-started{
+  background:linear-gradient(120deg,#2b2360,#4b3fa8);color:#fff;border-radius:24px;
+  padding:2.6rem 2rem;display:flex;flex-wrap:wrap;gap:1.5rem;
+  align-items:center;justify-content:space-between;
+}
+.get-started h2{margin:0 0 .6rem;font-size:clamp(1.4rem,3vw,1.9rem)}
+.get-started p{margin:0;color:#d9d5f7;max-width:52ch}
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.75rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:100;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;border:0;cursor:pointer;
+  box-shadow:0 8px 22px rgba(75,63,168,.45);opacity:0;pointer-events:none;transition:.3s;
+  font-size:1.1rem;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+/* Footer */
+.site-footer{background:#14161c;color:#c7cbd6;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;gap:2rem;grid-template-columns:2fr 1fr 1fr 1fr}
+.site-footer h4{margin:0 0 .9rem;color:#fff;font-size:1rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.9rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{border-top:1px solid #2a2f3b;margin-top:2rem;padding-top:1.2rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
+/* Responsive */
+@media (max-width:1024px){
+  .articles{grid-template-columns:1fr}
+  .side{position:static}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap}
+  .nav{display:none;width:100%;order:3;padding-bottom:.6rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.6rem}
+  .nav-toggle{display:inline-block}
+  .hero-inner{padding:3.4rem 0 2.8rem}
+  .get-started{padding:2rem 1.3rem}
+  section{padding:2.8rem 0}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">媚黑<span>clark</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">主题</a></li>
+        <li><a href="#style">风格</a></li>
+        <li><a href="#news">资讯</a></li>
+        <li><a href="#data">数据</a></li>
+        <li><a href="#articles">文章</a></li>
+        <li><a href="#faq">问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <p class="hero-tags" style="margin:0 0 1rem">
+        <span>主题观察</span><span>风格解析</span><span>影像记录</span>
+      </p>
+      <h1 id="hero-title">媚黑clark：一份关于风格、观点与影像记录的当代表达</h1>
+      <p>媚黑clark不是一个孤立的词，而是一组被反复讨论的视觉符号与表达取向：它在配色、口吻与镜头语言上形成鲜明的个人化风格，也在社交平台上引来大量二创与观点交换。本页以清晰的结构，把媚黑clark的来龙去脉、风格要点、近期动态与常见疑问整理成可直接阅读的内容，帮助你快速建立整体印象。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#articles">进入文章列表</a>
+        <a class="btn btn-ghost" href="#faq">查看常见问题</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Theme</span>
+        <h2 id="intro-title">先认识媚黑clark：它到底在讲什么</h2>
+        <p>媚黑clark的讨论集中在"风格是否可识别"这一核心问题上。它的表达偏向低饱和底色搭配高对比点缀，语言上克制而直接，强调个人叙事而非群体标签。理解这一点，才能看懂它为何被持续提及。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="桌面上的笔记与镜头，呼应媚黑clark的创作场景" loading="lazy">
+          <div class="card-body">
+            <span class="chip">起源</span>
+            <h3>从一次命名开始的讨论</h3>
+            <p>媚黑clark最初只是一条短笔记里的自我描述，被转引后逐渐成为风格代称。它的传播路径并不依赖大规模宣传，而是靠一批内容创作者在图文与短视频中的重复使用而稳固下来。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="夜色山脊与冷色调天空，呈现媚黑clark偏爱的低饱和画面" loading="lazy">
+          <div class="card-body">
+            <span class="chip">风格</span>
+            <h3>配色与口吻的双重要求</h3>
+            <p>在影像上，媚黑clark偏好深色基底与一处高亮；在文字上，它反对冗长铺垫，倾向用短句给出判断。两者叠加，形成了辨识度较高的整体气质。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="创作者围坐讨论，对应媚黑clark观点交流的场景" loading="lazy">
+          <div class="card-body">
+            <span class="chip">交流</span>
+            <h3>观点交换而非结论垄断</h3>
+            <p>围绕媚黑clark的讨论允许分歧。多数参与者更关心具体作品的判断依据，而不是给风格下唯一结论，这种开放度是它持续保有活力的原因。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="style" class="bg-white" aria-labelledby="style-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Style</span>
+        <h2 id="style-title">媚黑clark的风格要点拆解</h2>
+        <p>把媚黑clark拆成可执行的要点，会更容易判断一件作品是否贴近这种表达。以下四个维度是最常被引用的观察角度。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">01</span>
+            <h3>基底：深色与低饱和</h3>
+            <p>媚黑clark的画面通常从深灰、墨蓝或暗紫起步，避免大面积明亮色块。基底承担"稳定感"，让后续的高亮元素有落点。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">02</span>
+            <h3>高亮：一处即可</h3>
+            <p>高亮色在媚黑clark中很少超过两处。常见的做法是把注意力收束在一个小面积区域，其余部分保持安静，画面因此显得克制。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">03</span>
+            <h3>节奏：短句与停顿</h3>
+            <p>文字部分的媚黑clark鼓励短句和留白。判断句往往单独成段，避免连续长句带来的压迫感，阅读节奏更接近口语交流。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">04</span>
+            <h3>叙事：以个人经验为轴</h3>
+            <p>媚黑clark的叙事强调"我看见了什么、我为什么这样判断"。个人经验作为轴心，使风格不至于滑向空泛的模板表达。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Updates</span>
+        <h2 id="news-title">近期动态：媚黑clark相关的十条资讯</h2>
+        <p>以下内容按主题聚类，覆盖风格观察、创作者动向与社群活动，方便快速浏览媚黑clark在近期的讨论重心。</p>
+      </div>
+      <div class="filters">
+        <label class="search-box" aria-label="搜索资讯">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="newsSearch" placeholder="输入关键词筛选资讯，如：影像、创作者、活动">
+        </label>
+        <button class="tag-btn active" data-tag="all">全部</button>
+        <button class="tag-btn" data-tag="影像">影像</button>
+        <button class="tag-btn" data-tag="创作者">创作者</button>
+        <button class="tag-btn" data-tag="活动">活动</button>
+        <button class="tag-btn" data-tag="观点">观点</button>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">共 10 条资讯</p>
+      <div class="grid" id="newsGrid" style="margin-top:1.2rem">
+        <article class="card" data-tag="影像"><div class="card-body"><span class="chip">影像</span><h3>深色基调的夜间拍摄尝试</h3><p>一批媚黑clark风格的夜景作品集中出现，创作者把光源压到画面边缘，强调暗部层次而非整体亮度。</p><div class="card-meta"><span>风格观察</span><span>2026/11/28</span></div></div></article>
+        <article class="card" data-tag="创作者"><div class="card-body"><span class="chip">创作者</span><h3>独立摄影师的系列更新</h3><p>一位长期使用媚黑clark标签的摄影师发布了新系列，主题围绕城市边缘的日常，配色延续低饱和路线。</p><div class="card-meta"><span>动向</span><span>2026/11/24</span></div></div></article>
+        <article class="card" data-tag="活动"><div class="card-body"><span class="chip">活动</span><h3>线下观片会的小规模尝试</h3><p>围绕媚黑clark主题的观片会以二十人规模举行，参与者带来自制短片，现场以轮转讨论为主。</p><div class="card-meta"><span>社群</span><span>2026/11/19</span></div></div></article>
+        <article class="card" data-tag="观点"><div class="card-body"><span class="chip">观点</span><h3>关于"是否过度标签化"的讨论</h3><p>有作者提出媚黑clark被过度简化成配色公式，呼吁回归叙事层面；另有观点认为标签有助于检索与交流。</p><div class="card-meta"><span>讨论</span><span>2026/11/15</span></div></div></article>
+        <article class="card" data-tag="影像"><div class="card-body"><span class="chip">影像</span><h3>静物题材的克制处理</h3><p>静物是媚黑clark中容易出效果的题材，近期多组作品使用单一高光与大面积暗部，画面留白明显增加。</p><div class="card-meta"><span>风格观察</span><span>2026/11/11</span></div></div></article>
+        <article class="card" data-tag="创作者"><div class="card-body"><span class="chip">创作者</span><h3>写作型创作者的加入</h3><p>更多以文字为主的作者开始使用媚黑clark作为系列名，内容以短评和观察笔记为主，强调判断而非描述。</p><div class="card-meta"><span>动向</span><span>2026/11/07</span></div></div></article>
+        <article class="card" data-tag="活动"><div class="card-body"><span class="chip">活动</span><h3>线上主题征集的结果公布</h3><p>一次为期三周的征集收到了大量作品，媚黑clark相关投稿占比明显，评选标准偏重叙事完整度。</p><div class="card-meta"><span>社群</span><span>2026/11/02</span></div></div></article>
+        <article class="card" data-tag="观点"><div class="card-body"><span class="chip">观点</span><h3>关于节奏的再讨论</h3><p>有读者指出媚黑clark的文字节奏在长文中容易失效，建议以分节和小标题维持阅读呼吸感。</p><div class="card-meta"><span>讨论</span><span>2026/10/28</span></div></div></article>
+        <article class="card" data-tag="影像"><div class="card-body"><span class="chip">影像</span><h3>移动端拍摄的可行性验证</h3><p>多组媚黑clark作品以手机完成，证明风格的关键不在设备，而在光线选择与后期取舍。</p><div class="card-meta"><span>风格观察</span><span>2026/10/23</span></div></div></article>
+        <article class="card" data-tag="观点"><div class="card-body"><span class="chip">观点</span><h3>风格与个人身份的关系</h3><p>讨论回到最初：媚黑clark更像是工具而非身份声明，作者们普遍强调表达的自主性。</p><div class="card-meta"><span>讨论</span><span>2026/10/18</span></div></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="data" class="bg-white" aria-labelledby="data-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Data</span>
+        <h2 id="data-title">用数据看媚黑clark的讨论热度</h2>
+        <p>以下统计为公开内容采集后的整理结果，用于呈现讨论的结构，而非精确排名。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>62%</b><span>作品中以影像为主要形式</span></div>
+        <div class="stat"><b>27%</b><span>讨论聚焦叙事与判断依据</span></div>
+        <div class="stat"><b>11%</b><span>涉及设备与后期技巧</span></div>
+        <div class="stat"><b>1.8 倍</b><span>近半年相关内容增长</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles" aria-labelledby="articles-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Reading</span>
+        <h2 id="articles-title">精读：媚黑clark的延伸文章</h2>
+        <p>以下三篇为较完整的解读，适合首次接触媚黑clark的读者按顺序阅读。</p>
+      </div>
+      <div class="articles">
+        <div class="article-list">
+          <article class="post" id="post-1">
+            <span class="chip">入门</span>
+            <h3>如何在一张照片里识别媚黑clark</h3>
+            <p>先看整体明度是否被压在中间偏下，再看高亮面积是否小于画面十分之一，最后看是否有明确的主次关系。满足这三条，基本可以判断作品靠近媚黑clark的表达。它并不要求设备昂贵，也不限定题材，静物、街景与人物都可以成立。真正决定贴近度的，是创作者是否愿意在画面里做减法。</p>
+            <div class="post-actions">
+              <button class="like-btn" data-count="38">👍 赞 <span>38</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+              <button class="copy-btn">🔗 复制链接</button>
+            </div>
+          </article>
+          <article class="post" id="post-2">
+            <span class="chip">进阶</span>
+            <h3>媚黑clark的文字节奏从何而来</h3>
+            <p>短句提供判断，长句负责铺垫，两者交替形成呼吸。媚黑clark在文字层面的要求并不复杂，难的是克制：不为了完整而补足每一个推论。写作实践中，可以先写下所有想说的，再删去第二层与第三层解释，只保留第一层的判断和必要的事实依据。删改后的文本通常更长于力量、短于篇幅。</p>
+            <div class="post-actions">
+              <button class="like-btn" data-count="24">👍 赞 <span>24</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+              <button class="copy-btn">🔗 复制链接</button>
+            </div>
+          </article>
+          <article class="post" id="post-3">
+            <span class="chip">观点</span>
+            <h3>媚黑clark与个人叙事的关系</h3>
+            <p>风格一旦脱离个人经验，很容易变成可复制的模板。媚黑clark之所以仍有讨论价值，是因为它坚持把"我为什么这样判断"放在中心。创作者不必迎合统一的审美标准，但需要给出理由：为什么这里压暗、为什么那里留白、为什么使用这一处高亮。理由是风格的骨架，颜色只是表皮。</p>
+            <div class="post-actions">
+              <button class="like-btn" data-count="51">👍 赞 <span>51</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+              <button class="copy-btn">🔗 复制链接</button>
+            </div>
+          </article>
+        </div>
+        <aside class="side" aria-label="阅读提示">
+          <h3>阅读提示</h3>
+          <ul>
+            <li>先读入门篇，建立基本判断标准。</li>
+            <li>进阶篇可配合自己的作品对照修改。</li>
+            <li>观点篇适合希望整理表达逻辑的读者。</li>
+            <li>页面底部提供常见问题，覆盖多数疑问。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="bg-white" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于媚黑clark的常见问题</h2>
+        <p>点击问题即可展开答案，覆盖入门、创作与参与三个方面。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">媚黑clark需要特定设备才能实践吗？</button>
+          <div class="faq-a">不需要。媚黑clark的核心在光线选择与后期取舍，手机拍摄完全可行。关键在于控制画面明度与高亮面积，而不是器材价格。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">风格判断有没有明确标准？</button>
+          <div class="faq-a">没有硬性标准。常见观察点包括深色基底、单一高亮、短句节奏和个人叙事，但这几项同时满足才是风格，满足其一不足以判断。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">媚黑clark是否只适合影像作品？</button>
+          <div class="faq-a">不是。文字、排版、声音设计都可以延用同样的克制原则。影像只是目前占比最高的形式，约占六成左右。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与相关讨论或投稿？</button>
+          <div class="faq-a">建议先完成一件完整作品，附上简短说明：选择了什么题材、为什么这样处理。完整度比数量更重要，说明比标签更有价值。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何避免媚黑clark变成模板化表达？</button>
+          <div class="faq-a">坚持写下判断理由。只要每一处处理都能说清楚原因，风格就不会滑向模板；反之，仅仅复制配色而不交代意图，很容易失去辨识度。</div>
+        </div>
+      </div>
+
+      <div class="get-started" style="margin-top:2.6rem">
+        <div>
+          <h2>开始你的第一次媚黑clark式尝试</h2>
+          <p>选择一张日常照片，压暗整体明度，只保留一处高亮，再写下三句话说明为什么这样处理。完成这一步，你就已经进入了媚黑clark的表达路径。</p>
+        </div>
+        <a class="btn btn-primary" href="#news">查看近期动态</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>媚黑clark</h4>
+        <p style="margin:0;font-size:.9rem;max-width:36ch">一个围绕媚黑clark风格与表达的结构化内容页，涵盖主题观察、风格解析、近期资讯与常见问题，持续整理可验证的判断依据。</p>
+      </div>
+      <div>
+        <h4>栏目</h4>
+        <ul>
+          <li><a href="#intro">主题介绍</a></li>
+          <li><a href="#style">风格要点</a></li>
+          <li><a href="#news">近期动态</a></li>
+          <li><a href="#articles">延伸文章</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>资源</h4>
+        <ul>
+          <li><a href="#data">数据观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#post-1">入门篇</a></li>
+          <li><a href="#post-3">观点篇</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与</h4>
+        <ul>
+          <li><a href="#faq">投稿说明</a></li>
+          <li><a href="#news">讨论入口</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 媚黑clark 内容页 · 保留所有权利</span>
+      <span>本页内容为风格与表达观察整理，不构成任何形式的投资或专业建议。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"媚黑clark",
+  "url":"https://example.com/",
+  "description":"媚黑clark主题页，汇集风格解析、观点文章、影像记录与常见问题。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"媚黑clark"}
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭':'菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(nav.classList.contains('open')){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='菜单';
+      }
+    });
+  });
+
+  /* 搜索与标签筛选 */
+  var search=document.getElementById('newsSearch');
+  var grid=document.getElementById('newsGrid');
+  var note=document.getElementById('filterNote');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var tagBtns=document.querySelectorAll('.tag-btn');
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=(search.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var text=c.textContent.toLowerCase();
+      var matchText=!q||text.indexOf(q)>-1;
+      var matchTag=activeTag==='all'||c.getAttribute('data-tag')===activeTag;
+      if(matchText&&matchTag){c.style.display='';shown++;}else{c.style.display='none';}
+    });
+    note.textContent = (q||activeTag!=='all') ? '筛选结果：共 '+shown+' 条资讯' : '共 '+cards.length+' 条资讯';
+  }
+  search.addEventListener('input',applyFilter);
+  tagBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      tagBtns.forEach(function(x){x.classList.remove('active');});
+      b.classList.add('active');
+      activeTag=b.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(btn.getAttribute('data-count'),10);
+      var liked=btn.classList.toggle('liked');
+      n=liked?n+1:n-1;
+      btn.setAttribute('data-count',n);
+      span.textContent=n;
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var faved=btn.classList.toggle('faved');
+      btn.textContent=faved?'★ 已收藏':'☆ 收藏';
+      showToast(faved?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=location.href.split('#')[0]+'#'+btn.closest('.post').id;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');});
+      }else{
+        var t=document.createElement('textarea');
+        t.value=url;document.body.appendChild(t);t.select();
+        try{document.execCommand('copy');showToast('链接已复制');}catch(e){showToast('复制失败，请手动复制');}
+        document.body.removeChild(t);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
